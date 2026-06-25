@@ -6,44 +6,54 @@
   <title>BetTax Ledger Support</title>
   <meta name="description" content="Support information for BetTax Ledger.">
   <style>
-    :root { color-scheme: light; --ink:#0b0f0d; --muted:#5d645f; --line:#e8ece9; --soft:#f6f8f6; --green:#17863f; }
+    :root { color-scheme: light; --ink:#080a09; --muted:#59625c; --line:#dde4df; --paper:#fbfcfa; --green:#17863f; --soft:#f2f6f2; }
     * { box-sizing: border-box; }
-    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Segoe UI",sans-serif; color:var(--ink); background:#fff; line-height:1.5; }
-    main, footer { max-width:760px; margin:0 auto; padding:42px 22px; }
-    nav { display:flex; justify-content:space-between; gap:16px; margin-bottom:54px; }
-    a { color:var(--ink); font-weight:700; text-decoration:none; }
-    .eyebrow { color:var(--green); font-weight:800; text-transform:uppercase; letter-spacing:.12em; font-size:13px; }
-    h1 { font-size:clamp(42px,7vw,70px); line-height:1; margin:14px 0 22px; letter-spacing:0; }
+    body { margin:0; background:var(--paper); color:var(--ink); font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Segoe UI",sans-serif; line-height:1.5; }
+    main, footer { width:min(820px, calc(100% - 44px)); margin:0 auto; }
+    nav { display:flex; align-items:center; justify-content:space-between; gap:18px; padding:28px 0; border-bottom:1px solid var(--line); }
+    .brand { display:inline-flex; align-items:center; gap:12px; color:var(--ink); text-decoration:none; font-weight:800; }
+    .brand img { width:42px; height:42px; border-radius:8px; }
+    .links { display:flex; gap:18px; flex-wrap:wrap; }
+    a { color:var(--ink); font-weight:750; text-decoration:none; }
+    a:hover { color:var(--green); }
+    .eyebrow { margin-top:54px; color:var(--green); font-size:13px; font-weight:900; letter-spacing:.14em; text-transform:uppercase; }
+    h1 { margin:14px 0 18px; font-size:clamp(46px,8vw,82px); line-height:.94; letter-spacing:0; }
     p, li { color:var(--muted); font-size:18px; }
-    .panel { border:1px solid var(--line); border-radius:20px; padding:24px; background:var(--soft); margin:28px 0; }
-    .email { font-size:24px; color:var(--ink); font-weight:800; overflow-wrap:anywhere; }
-    h2 { font-size:22px; margin-top:34px; }
-    footer { border-top:1px solid var(--line); color:var(--muted); }
+    .email { display:block; margin:26px 0 36px; padding:18px; border:1px solid var(--line); border-radius:8px; background:var(--soft); font-size:24px; font-weight:850; overflow-wrap:anywhere; }
+    section { border-top:1px solid var(--line); padding-top:24px; margin-top:28px; }
+    h2 { margin:0 0 10px; font-size:22px; }
+    footer { border-top:1px solid var(--line); margin-top:54px; padding:28px 0 46px; color:var(--muted); }
+    @media (max-width:640px) { nav { align-items:flex-start; flex-direction:column; } }
   </style>
 </head>
 <body>
   <main>
     <nav>
-      <a href="../">BetTax Ledger</a>
-      <a href="../privacy/">Privacy</a>
+      <a class="brand" href="../"><img src="../assets/app-icon.png" alt="">BetTax Ledger</a>
+      <div class="links">
+        <a href="../privacy/">Privacy</a>
+      </div>
     </nav>
     <div class="eyebrow">Support</div>
     <h1>BetTax Ledger Support</h1>
     <p>For app support, email:</p>
-    <div class="panel">
-      <a class="email" href="mailto:support@mattnewman.com">support@mattnewman.com</a>
-    </div>
-    <h2>Helpful details to include</h2>
-    <ul>
-      <li>Device model and iOS version</li>
-      <li>BetTax Ledger app version</li>
-      <li>A short description of the issue</li>
-    </ul>
-    <h2>Please do not send</h2>
-    <p>Do not send Social Security numbers, tax returns, betting account passwords, or sensitive financial documents.</p>
-    <p>BetTax Ledger is a local-only finance utility. It does not provide tax, legal, financial, gambling, betting, odds, picks, or tax-filing advice.</p>
+    <a class="email" href="mailto:support@mattnewman.com">support@mattnewman.com</a>
+
+    <section>
+      <h2>Helpful details to include</h2>
+      <ul>
+        <li>Device model and iOS version</li>
+        <li>BetTax Ledger app version</li>
+        <li>A short description of the issue</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Please do not send</h2>
+      <p>Do not send Social Security numbers, tax returns, betting account passwords, or sensitive financial documents.</p>
+      <p>BetTax Ledger is a local-only finance utility. It does not provide tax, legal, financial, gambling, betting, odds, picks, or tax-filing advice.</p>
+    </section>
   </main>
   <footer>BetTax Ledger</footer>
 </body>
 </html>
-
